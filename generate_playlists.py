@@ -128,5 +128,4 @@ def main():
         for nombre, grupo, logo, cuid, url in canales:
             f.write(f"{nombre} | {grupo} | {cuid} | {url}\n")
 
-if _name_ == "_main_":
     main()
