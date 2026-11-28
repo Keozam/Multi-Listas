@@ -1,4 +1,4 @@
-name: Actualizar Multi-Listas
+name: Auto-update lista
 
 on:
   schedule:
@@ -11,19 +11,36 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Ver que archivos hay
+        run: |
+          echo "=== ARCHIVOS ==="
+          ls -la
+          echo "=== LINEAS ==="
+          wc -l generate_playlists.py paginas.txt lista.m3u
+          echo "=== PRIMERAS LINEAS DE PAGINAS ==="
+          head -n 20 paginas.txt
+          echo "=== PRIMERAS LINEAS DE SCRIPT ==="
+          head -n 20 generate_playlists.py
+
       - name: Instalar Playwright
         run: |
-          pip install playwright
+          pip install playwright requests
           playwright install chromium --with-deps
 
       - name: Sacar por pagina web
-        run: python3 -u generate_playlists.py
+        run: |
+          echo "=== INICIO SCRIPT ==="
+          python3 -u generate_playlists.py
+          echo "=== FIN SCRIPT codigo $? ==="
+          echo "=== LISTA ==="
+          ls -lh lista.m3u
+          head -n 20 lista.m3u
 
       - name: Guardar cambios
         run: |
           git config user.name "github-actions"
-          git config user.email "github-actions@github.com"
+          git config user.email "actions@github.com"
+          git pull --rebase origin main || true
           git add lista.m3u
-          git commit -m "Auto update lista" || echo "Sin cambios"
-          git pull --rebase origin main
-          git push
+          git commit -m "Auto-update lista" || echo "Sin cambios"
+          git push origin main || true
