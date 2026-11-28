@@ -21,7 +21,7 @@ Repo que saca video de paginas web y genera una lista.
 https://www.canal22.org.mx/mx_nuestro_cine.html
 3. Commit y corre el workflow
 
-## URL para xTeVe / XUI
+## URL remota
 
 https://raw.githubusercontent.com/Keozam/Multi-Listas/main/lista.m3u
 
