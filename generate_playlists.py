@@ -37,7 +37,6 @@ async def main():
     with open("paginas.txt", encoding="utf-8") as f:
         lineas = [l.strip() for l in f if l.strip()]
 
-    lineas = lineas[2:]
     canales = []
     for i in range(0, len(lineas), 2):
         if i + 1 < len(lineas):
