@@ -1,23 +1,19 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="nuestro.cine.22.2" tvg-name="Nuestro Cine 22.2" tvg-logo="https://logo.clearbit.com/canal22.org.mx" group-title="PAGINAS",Nuestro Cine 22.2
 https://5fc584f3f19c9.streamlock.net/canal222/videocanal222/playlist.m3u8
-#EXTINF:-1 tvg-id="latina.tv" tvg-name="Latina TV" tvg-logo="https://logo.clearbit.com/canal26.com" group-title="PAGINAS",Latina TV
-https://g2.proy-slo.transport.edge-access.net/a06/ngrp:latinatv-100188_all/Playlist.m3u8?sense=true
-#EXTINF:-1 tvg-id="musictop" tvg-name="MusicTop" tvg-logo="https://logo.clearbit.com/canal26.com" group-title="PAGINAS",MusicTop
-https://g3.vxral-slo.transport.edge-access.net/a01/ngrp:musictop-100188_all/Playlist.m3u8?sense=true
-#EXTINF:-1 tvg-id="el.canal.de.la.musica" tvg-name="El Canal de la Musica" tvg-logo="https://logo.clearbit.com/cronica.com.ar" group-title="PAGINAS",El Canal de la Musica
-https://g4.mc-hor.transport.edge-access.net/b08/ngrp:CM_CanaldelaMusica-100044_all/Playlist.m3u8?sense=true
-#EXTINF:-1 tvg-id="el.financiero.tv" tvg-name="El Financiero TV" tvg-logo="https://logo.clearbit.com/elfinanciero.com.mx" group-title="PAGINAS",El Financiero TV
-https://dmxleo.dailymotion.com/cdn/manifest/video/x90qe0k.m3u8?af=2%2C7%2C8%2C9&vv=1%2C2%2C3%2C4%2C5%2C6%2C7%2C8%2C11%2C12%2C13%2C14&mm=video%2Fmp4%2Cvideo%2Fwebm%2Caudio%2Fmp4%2Caudio%2Fmpeg%2Caudio%2Faac%2Caudio%2Fmpeg3%2Caudio%2Fmp3%2Caudio%2Fvnd.wave%2Caudio%2Fwav%2Caudio%2Fwave%2Caudio%2Fogg%2Caudio%2Fvorbis%2Cimage%2Fjpeg%2Cimage%2Fpng%2Cimage%2Fwebp%2Cimage%2Fsvg%2Bxml&cse=1k8ggfk70963b683fc4&rts=253116&rhv=1&cen=prod&rla=en&cpr=default&eb=https%3A%2F%2Fwww.elfinanciero.com.mx%2F&ps=1075x605&td=www.elfinanciero.com.mx&reader_gdpr_flag=0&reader_gdpr_consent=&gdpr_binary_consent=opt-out&gdpr_comes_from_infopack=0&reader_us_privacy=1---&vl=-1&ciid=1k8ggfk70963b683fc4_VMAP_0_0&cidx=0&sidx=0&vidIdx=0&omp=Dailymotion%2F1.0&omn=0&imal=1&3pcb=0&rap=1&apo=monetization&pos=1&pdm=regular&csr=1&pbm=2
-#EXTINF:-1 tvg-id="40media.ent.channel" tvg-name="40 Media Ent Channel" tvg-logo="https://logo.clearbit.com/40mediagroup.com" group-title="PAGINAS",40 Media Ent Channel
+#EXTINF:-1 tvg-id="latinatv" tvg-name="Latina TV" tvg-logo="https://logo.clearbit.com/canal26.com" group-title="MULTILISTAS",Latina TV
+https://g3.mc-hor.transport.edge-access.net/a06/ngrp:latinatv-100188_all/Playlist.m3u8?sense=true
+#EXTINF:-1 tvg-id="musictop" tvg-name="MusicTop" tvg-logo="https://logo.clearbit.com/canal26.com" group-title="MULTILISTAS",MusicTop
+https://g1.proy-slo.transport.edge-access.net/a01/ngrp:musictop-100188_all/Playlist.m3u8?sense=true
+#EXTINF:-1 tvg-id="CM" tvg-name="CM" tvg-logo="https://logo.clearbit.com/cronica.com.ar" group-title="MULTILISTAS",CM
+https://g5.proy-hor.transport.edge-access.net/b08/ngrp:CM_CanaldelaMusica-100044_all/Playlist.m3u8?sense=true
+#EXTINF:-1 tvg-id="ElFinanciero" tvg-name="El Financiero TV" tvg-logo="https://logo.clearbit.com/elfinanciero.com.mx" group-title="MULTILISTAS",El Financiero TV
+https://dmxleo.dailymotion.com/cdn/manifest/video/x90qe0k.m3u8?bs=1&rid=0&cookie_sync_ab_gk=1&reader_gdpr_flag=0&reader_gdpr_consent=&gdpr_binary_consent=opt-out&gdpr_comes_from_infopack=0&reader_us_privacy=1YNY&gpp_pl=DBABLA%7EBVQqAAAAAWA&gpp_pls=7&eb=https%3A%2F%2Fwww.elfinanciero.com.mx%2F
+#EXTINF:-1 tvg-id="EntChannel" tvg-name="Ent Channel" tvg-logo="https://logo.clearbit.com/40mediagroup.com" group-title="MULTILISTAS",Ent Channel
 https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-id="40media.ent.movies" tvg-name="40 Media Ent Movies" tvg-logo="https://logo.clearbit.com/40mediagroup.com" group-title="PAGINAS",40 Media Ent Movies
+#EXTINF:-1 tvg-id="EntMovies" tvg-name="Ent Movies" tvg-logo="https://logo.clearbit.com/40mediagroup.com" group-title="MULTILISTAS",Ent Movies
 https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-id="40media.ent.family" tvg-name="40 Media Ent Family" tvg-logo="https://logo.clearbit.com/40mediagroup.com" group-title="PAGINAS",40 Media Ent Family
+#EXTINF:-1 tvg-id="EntFamily" tvg-name="Ent Family" tvg-logo="https://logo.clearbit.com/40mediagroup.com" group-title="MULTILISTAS",Ent Family
 https://cdn.40mediagroup.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-id="40media.ent.comedy" tvg-name="40 Media Ent Comedy" tvg-logo="https://logo.clearbit.com/40mediagroup.com" group-title="PAGINAS",40 Media Ent Comedy
-https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-id="40media.ent.family" tvg-name="40 Media Ent Family" tvg-logo="https://logo.clearbit.com/40mediagroup.com" group-title="PAGINAS",40 Media Ent Family
-https://cdn.40mediagroup.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-id="40media.ent.comedy" tvg-name="40 Media Ent Comedy" tvg-logo="https://logo.clearbit.com/40mediagroup.com" group-title="PAGINAS",40 Media Ent Comedy
+#EXTINF:-1 tvg-id="EntComedy" tvg-name="Ent Comedy" tvg-logo="https://logo.clearbit.com/40mediagroup.com" group-title="MULTILISTAS",Ent Comedy
 https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
