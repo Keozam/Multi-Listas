@@ -1,0 +1,233 @@
+#EXTM3U url-tvg="https://iptv-org.github.io/epg.xml"
+#EXTINF:-1 tvg-id="04411826bc3b" tvg-name="As3 Sport Tv" tvg-logo="https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg" group-title="DEPORTES",As3 Sport Tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:04411826bc3b SOURCE:iptv-latam TOKEN:NO
+https://streamtv.as3sport.online:3394/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="08decb53ff43" tvg-name="Awapa Sports Tv" tvg-logo="https://i.imgur.com/MNw5cJH.jpg" group-title="DEPORTES",Awapa Sports Tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:08decb53ff43 SOURCE:iptv-latam TOKEN:NO
+https://mgv-awapa.akamaized.net/hls/live/2104282/MGV_CHANNEL15/master.m3u8
+#EXTINF:-1 tvg-id="fb4d63cd6ef7" tvg-name="Aym Sports" tvg-logo="https://i.imgur.com/yu3Bpbd.png" group-title="DEPORTES",Aym Sports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:fb4d63cd6ef7 SOURCE:iptv-org-mx TOKEN:NO
+http://168.196.127.137:6001/play/a06v/index.m3u8
+#EXTINF:-1 tvg-id="2f935fa00d2f" tvg-name="Azteca Deportes Network" tvg-logo="https://match-images.icdb.tv/5913207f2494844101287828e87625eb.jpg" group-title="DEPORTES",Azteca Deportes Network
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:2f935fa00d2f SOURCE:iptv-org-mx TOKEN:NO
+http://38.194.226.190:8000/play/a02r/index.m3u8
+#EXTINF:-1 tvg-id="b92ca3bd619b" tvg-name="Band Sports" tvg-logo="https://i.imgur.com/EuPvzJe.png" group-title="DEPORTES",Band Sports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:b92ca3bd619b SOURCE:iptv-latam TOKEN:NO
+https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8
+#EXTINF:-1 tvg-id="bd31222fdb98" tvg-name="Canal Showsport" tvg-logo="https://i.imgur.com/0L9tW3Z.png" group-title="DEPORTES",Canal Showsport
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:bd31222fdb98 SOURCE:iptv-latam TOKEN:NO
+https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
+#EXTINF:-1 tvg-id="7ecf20fb1f5a" tvg-name="Cdn Deportes" tvg-logo="https://i.imgur.com/yU5LqTL.png" group-title="DEPORTES",Cdn Deportes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:7ecf20fb1f5a SOURCE:iptv-latam TOKEN:NO
+https://hls.tvabierta.net/hls/036.m3u8
+#EXTINF:-1 tvg-id="1db0813019d3" tvg-name="Claro Sport" tvg-logo="https://static.wikia.nocookie.net/liga-mx/images/3/32/ClaroSportsLogo.png/revision/latest?cb=20151222200513&path-prefix=es" group-title="DEPORTES",Claro Sport
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:1db0813019d3 SOURCE:youtube TOKEN:NO
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1795859507/ei/008Ka9-eAvnrlu8PjrTY6QI/ip/201.165.130.198/id/EhMrJtDxY2A.3/itag/301/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D299/rqh/1/hls_chunk_host/rr13---sn-2o9gv5-5a.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/gcr/mx/ss/1/ssa/1/bui/AZFAFb_AX5NuY2_ln-6l9fDKgIz3Adt11qx0haJDsN7QqvPxNVPZdtcU5AsCHVIN4Lyy2T63JB7v1bbY/spc/nfZ8ZvJZKJovuXV1RvfWBO-RQ8iNk0bEuhr1c7bjS33xnoffMnYGoKApNmsR/vprv/1/reg/0/playlist_type/DVR/initcwndbps/363625/met/1795837907,/mh/9r/mm/44/mn/sn-2o9gv5-5a/ms/lva/mv/m/mvi/13/pl/24/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115/mt/1795837474/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,gcr,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRAIgHglzjKmlkpUazQpM6DMXEJprCLIoUWFSkDUAKGU1pK8CIFL5FGrueiAL0tyOHHDUMO73UzrZRRHvYdVxqhEOAyf-/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIhAMp5pY-9CULD9Cmi4xNLrPDSSrbJSdXF95fTIZp5b8s_AiAnAMyqkj78hLurlSEojmCuWskTxVAiN1KpX3DdmPtmCQ%3D%3D/playlist/index.m3u8
+#EXTINF:-1 tvg-id="f5a194425981" tvg-name="Claro Sports" tvg-logo="https://i.imgur.com/n0kd17r.png" group-title="DEPORTES",Claro Sports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:f5a194425981 SOURCE:iptv-latam TOKEN:NO
+http://45.171.64.30:6060/play/a00w/index.m3u8
+#EXTINF:-1 tvg-id="8c183fa68939" tvg-name="Dsports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="DEPORTES",Dsports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:8c183fa68939 SOURCE:iptv-latam TOKEN:NO
+http://38.187.7.252:8000/play/a03d/index.m3u8
+#EXTINF:-1 tvg-id="c2d4a0057153" tvg-name="Dsports 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/DIRECTV_Sports_2_Latin_America_%282018%29.svg/960px-DIRECTV_Sports_2_Latin_America_%282018%29.svg.png" group-title="DEPORTES",Dsports 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:c2d4a0057153 SOURCE:iptv-latam TOKEN:NO
+http://45.134.141.161:2200/ARG/DTV_SP2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="e748f3c03f7c" tvg-name="Espn" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="DEPORTES",Espn
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:e748f3c03f7c SOURCE:iptv-latam TOKEN:NO
+http://181.78.197.59:8000/play/a07z/index.m3u8
+#EXTINF:-1 tvg-id="26564376f9d7" tvg-name="Espn 2 Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="DEPORTES",Espn 2 Latin America
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:26564376f9d7 SOURCE:iptv-latam TOKEN:NO
+https://barinaslive1.boldmss.com/ESPN_2/ESPN_2.isml/ESPN_2.m3u8
+#EXTINF:-1 tvg-id="aa1a3337cc78" tvg-name="Espn 2 Latin America Argentina" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="DEPORTES",Espn 2 Latin America Argentina
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:aa1a3337cc78 SOURCE:iptv-latam TOKEN:NO
+https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn2-mux/playlist.m3u8
+#EXTINF:-1 tvg-id="30660baf8e44" tvg-name="Espn 2 Latin America Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="DEPORTES",Espn 2 Latin America Colombia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:30660baf8e44 SOURCE:iptv-latam TOKEN:NO
+http://38.211.118.56:50002/play/a0fa/index.m3u8
+#EXTINF:-1 tvg-id="3e99c57a516c" tvg-name="Espn 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-title="DEPORTES",Espn 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:3e99c57a516c SOURCE:iptv-latam TOKEN:NO
+http://190.83.2.182:8090/ESPN3/index.m3u8
+#EXTINF:-1 tvg-id="fe9961738845" tvg-name="Espn 3 Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-title="DEPORTES",Espn 3 Latin America
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:fe9961738845 SOURCE:iptv-latam TOKEN:NO
+https://barinaslive1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8
+#EXTINF:-1 tvg-id="3b6b14c31698" tvg-name="Espn 3 Latin America Argentina" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-title="DEPORTES",Espn 3 Latin America Argentina
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:3b6b14c31698 SOURCE:iptv-latam TOKEN:NO
+https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn3-mux/playlist.m3u8
+#EXTINF:-1 tvg-id="bfb9a69c9813" tvg-name="Espn 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="DEPORTES",Espn 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:bfb9a69c9813 SOURCE:iptv-latam TOKEN:NO
+http://181.78.197.59:8000/play/a07n/index.m3u8
+#EXTINF:-1 tvg-id="b71a745f93c7" tvg-name="Espn 4 Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="DEPORTES",Espn 4 Latin America
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:b71a745f93c7 SOURCE:iptv-latam TOKEN:NO
+https://barinaslive1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8
+#EXTINF:-1 tvg-id="64ac611394a5" tvg-name="Espn 5 Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png" group-title="DEPORTES",Espn 5 Latin America
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:64ac611394a5 SOURCE:iptv-latam TOKEN:NO
+http://181.78.12.119:16123/play/ch19/index.m3u8
+#EXTINF:-1 tvg-id="132247c67dae" tvg-name="Espn 6 Latin America" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png" group-title="DEPORTES",Espn 6 Latin America
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:132247c67dae SOURCE:iptv-latam TOKEN:NO
+https://barinaslive1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8
+#EXTINF:-1 tvg-id="6f693f1657d1" tvg-name="Espn 7 Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/ESPN_7_logo.svg/960px-ESPN_7_logo.svg.png" group-title="DEPORTES",Espn 7 Latin America
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:6f693f1657d1 SOURCE:iptv-latam TOKEN:NO
+https://barinaslive1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8
+#EXTINF:-1 tvg-id="ed08ea9e17a2" tvg-name="Espn Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="DEPORTES",Espn Latin America
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:ed08ea9e17a2 SOURCE:iptv-latam TOKEN:NO
+https://barinaslive1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8
+#EXTINF:-1 tvg-id="d7cf31710075" tvg-name="Espn Latin America Argentina" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="DEPORTES",Espn Latin America Argentina
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:d7cf31710075 SOURCE:iptv-latam TOKEN:NO
+https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn-mux/chunks.m3u8
+#EXTINF:-1 tvg-id="a052d1dd3050" tvg-name="Espn Latin America Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="DEPORTES",Espn Latin America Colombia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:a052d1dd3050 SOURCE:iptv-latam TOKEN:NO
+http://181.78.211.244:8005/play/a08q/index.m3u8
+#EXTINF:-1 tvg-id="1c8c709ea090" tvg-name="Espn Latin America Mexico" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="DEPORTES",Espn Latin America Mexico
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:1c8c709ea090 SOURCE:iptv-org-mx TOKEN:NO
+https://lilac19.pontiscloud.com/live/gt/ESPN/index.m3u8
+#EXTINF:-1 tvg-id="d44809ea3b4b" tvg-name="Espn Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-title="DEPORTES",Espn Premium
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:d44809ea3b4b SOURCE:iptv-latam TOKEN:NO
+http://45.134.141.161:2200/ARG/ESPN_Premium_Argentina_HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="d44809ea3b4b" tvg-name="Espn Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-title="DEPORTES",Espn Premium
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:d44809ea3b4b SOURCE:iptv-latam TOKEN:NO
+http://158.172.155.130:8000/play/a0ao/index.m3u8
+#EXTINF:-1 tvg-id="b742fb0472e8" tvg-name="Esports Max Tv" tvg-logo="https://i.imgur.com/OprRgQN.png" group-title="DEPORTES",Esports Max Tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:b742fb0472e8 SOURCE:iptv-latam TOKEN:NO
+https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="32f3121bc314" tvg-name="Fox Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="DEPORTES",Fox Sports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:32f3121bc314 SOURCE:iptv-latam TOKEN:NO
+http://138.59.227.20:8000/play/a085/index.m3u8
+#EXTINF:-1 tvg-id="32f3121bc314" tvg-name="Fox Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="DEPORTES",Fox Sports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:32f3121bc314 SOURCE:iptv-latam TOKEN:NO
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
+#EXTINF:-1 tvg-id="ae19b7f995b5" tvg-name="Itv Deportes" tvg-logo="https://iili.io/J1kV1Bn.png" group-title="DEPORTES",Itv Deportes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:ae19b7f995b5 SOURCE:iptv-org-mx TOKEN:NO
+https://thm-it-roku.otteravision.com/thm/it/it.m3u8
+#EXTINF:-1 tvg-id="48278fccc06c" tvg-name="Movistar Deportes" tvg-logo="https://i.imgur.com/Zt3iE86.png" group-title="DEPORTES",Movistar Deportes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:48278fccc06c SOURCE:iptv-latam TOKEN:NO
+http://195.178.110.110/movistar/index.m3u8
+#EXTINF:-1 tvg-id="d05e4086ef3b" tvg-name="Multivision Sports" tvg-logo="https://i.imgur.com/wLjSSo2.jpg" group-title="DEPORTES",Multivision Sports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:d05e4086ef3b SOURCE:iptv-latam TOKEN:NO
+https://stream.digitalgt.com:3605/live/multivisionsportslive.m3u8
+#EXTINF:-1 tvg-id="8ddcd3ff3dae" tvg-name="N Sports" tvg-logo="https://i.imgur.com/7QnJojr.png" group-title="DEPORTES",N Sports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:8ddcd3ff3dae SOURCE:iptv-latam TOKEN:NO
+https://ogc-nsprt-tcl-roku-syndication.otteravision.com/ogc/nsprt/nsprt.m3u8
+#EXTINF:-1 tvg-id="de1b375db1c4" tvg-name="Pluto Tv Deportes" tvg-logo="https://images.pluto.tv/channels/5dcde07af1c85b0009b18651/colorLogoPNG_1766080575034.png" group-title="DEPORTES",Pluto Tv Deportes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:de1b375db1c4 SOURCE:iptv-latam TOKEN:NO
+https://jmp2.uk/plu-5dcde07af1c85b0009b18651.m3u8
+#EXTINF:-1 tvg-id="a239c00572a9" tvg-name="Pluto Tv E-Sports" tvg-logo="https://images.pluto.tv/channels/5ff3934600d4c7000733ff49/colorLogoPNG.png" group-title="DEPORTES",Pluto Tv E-Sports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:a239c00572a9 SOURCE:iptv-latam TOKEN:NO
+https://jmp2.uk/plu-5ff3934600d4c7000733ff49.m3u8
+#EXTINF:-1 tvg-id="bb81ad902c75" tvg-name="Pluto Tv Esportes" tvg-logo="https://images.pluto.tv/channels/5f32d2db0af67400077f29c4/colorLogoSVG_1780355759776.svg" group-title="DEPORTES",Pluto Tv Esportes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:bb81ad902c75 SOURCE:iptv-latam TOKEN:NO
+https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8
+#EXTINF:-1 tvg-id="5df53c631b10" tvg-name="Radio Turrialba Tv Sports" tvg-logo="https://i.imgur.com/2ZcUXbE.png" group-title="DEPORTES",Radio Turrialba Tv Sports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:5df53c631b10 SOURCE:iptv-latam TOKEN:NO
+https://live-stream.iblups.com/live/a5ae024a1bbc4a05a68debbc9d379db6bb6a6da3.m3u8
+#EXTINF:-1 tvg-id="bd02461bebb8" tvg-name="Sky Sports 1" tvg-logo="https://i.imgur.com/9onSfMi.png" group-title="DEPORTES",Sky Sports 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:bd02461bebb8 SOURCE:iptv-org-mx TOKEN:NO
+http://45.228.234.9:8000/play/a06b/index.m3u8
+#EXTINF:-1 tvg-id="dd69552c6747" tvg-name="Sky Sports 2" tvg-logo="https://i.imgur.com/VM0a8Ny.png" group-title="DEPORTES",Sky Sports 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:dd69552c6747 SOURCE:iptv-org-mx TOKEN:NO
+http://200.115.120.1:8000/play/ca82266/index.m3u8
+#EXTINF:-1 tvg-id="3400972144bd" tvg-name="Sportsmax News" tvg-logo="https://i.imgur.com/IjN1Nhm.png" group-title="DEPORTES",Sportsmax News
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:3400972144bd SOURCE:iptv-latam TOKEN:NO
+http://181.79.86.130:8000/play/a081/index.m3u8
+#EXTINF:-1 tvg-id="f5b2ef313381" tvg-name="Sportv 2" tvg-logo="https://i.imgur.com/pBiUnb2.png" group-title="DEPORTES",Sportv 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:f5b2ef313381 SOURCE:iptv-latam TOKEN:NO
+http://195.178.110.110/sportv2/index.m3u8
+#EXTINF:-1 tvg-id="365fc6d09eca" tvg-name="Sportv 3" tvg-logo="https://i.imgur.com/mWOR8pi.png" group-title="DEPORTES",Sportv 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:365fc6d09eca SOURCE:iptv-latam TOKEN:NO
+http://195.178.110.110/sportv3/index.m3u8
+#EXTINF:-1 tvg-id="7f6972401eae" tvg-name="Tigo Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" group-title="DEPORTES",Tigo Sports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:7f6972401eae SOURCE:iptv-latam TOKEN:NO
+https://dipdxjic51jcl.cloudfront.net/out/v1/81f769d780694be488d85811331c8a4f/index.m3u8
+#EXTINF:-1 tvg-id="7f6972401eae" tvg-name="Tigo Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" group-title="DEPORTES",Tigo Sports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:7f6972401eae SOURCE:iptv-latam TOKEN:NO
+http://45.167.2.101:8000/play/a0pp/index.m3u8
+#EXTINF:-1 tvg-id="7f6972401eae" tvg-name="Tigo Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" group-title="DEPORTES",Tigo Sports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:7f6972401eae SOURCE:iptv-latam TOKEN:NO
+http://168.196.127.137:6001/play/a0ay/index.m3u8
+#EXTINF:-1 tvg-id="7f6972401eae" tvg-name="Tigo Sports+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" group-title="DEPORTES",Tigo Sports+
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:7f6972401eae SOURCE:iptv-latam TOKEN:NO
+https://stmv7.voxtvhd.com.br/xxvideo/xxvideo/playlist.m3u8
+#EXTINF:-1 tvg-id="b66f0eaacf26" tvg-name="Tnt Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" group-title="DEPORTES",Tnt Sports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:b66f0eaacf26 SOURCE:iptv-latam TOKEN:NO
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
+#EXTINF:-1 tvg-id="b66f0eaacf26" tvg-name="Tnt Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" group-title="DEPORTES",Tnt Sports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:b66f0eaacf26 SOURCE:iptv-latam TOKEN:NO
+http://181.78.79.131:8000/play/a0mo
+#EXTINF:-1 tvg-id="b66f0eaacf26" tvg-name="Tnt Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" group-title="DEPORTES",Tnt Sports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:b66f0eaacf26 SOURCE:iptv-latam TOKEN:NO
+http://205.235.6.29:8000/play/a0xa/index.m3u8
+#EXTINF:-1 tvg-id="4237875d5d1c" tvg-name="Tnt Sports Premium" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="DEPORTES",Tnt Sports Premium
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:4237875d5d1c SOURCE:iptv-latam TOKEN:NO
+https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8
+#EXTINF:-1 tvg-id="1c3bc7ccc47d" tvg-name="Tnt Sports Premium Argentinahd" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="DEPORTES",Tnt Sports Premium Argentinahd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:1c3bc7ccc47d SOURCE:iptv-latam TOKEN:NO
+http://181.78.79.131:8000/play/a0q9
+#EXTINF:-1 tvg-id="d18efef240bd" tvg-name="Tudn" tvg-logo="https://i.imgur.com/oT5CAvd.png" group-title="DEPORTES",Tudn
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:d18efef240bd SOURCE:iptv-org-mx TOKEN:NO
+https://streaming.alwaysdata.net/tudn.php
+#EXTINF:-1 tvg-id="2aaf0c473413" tvg-name="Tyc Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="DEPORTES",Tyc Sports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:2aaf0c473413 SOURCE:iptv-latam TOKEN:NO
+https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
+#EXTINF:-1 tvg-id="ec715dcfb645" tvg-name="Tyc Sports Usa" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="DEPORTES",Tyc Sports Usa
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:ec715dcfb645 SOURCE:iptv-latam TOKEN:NO
+http://45.170.130.224:8000/play/a020/index.m3u8
+#EXTINF:-1 tvg-id="caaba3362608" tvg-name="Win Sports" tvg-logo="https://i.imgur.com/DuSSrHV.png" group-title="DEPORTES",Win Sports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:caaba3362608 SOURCE:iptv-latam TOKEN:NO
+http://138.121.15.230:9002/WIN-SPORT/index.m3u8

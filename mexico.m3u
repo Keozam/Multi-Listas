@@ -1,0 +1,289 @@
+#EXTM3U url-tvg="https://iptv-org.github.io/epg.xml"
+#EXTINF:-1 tvg-id="a3afd164386a" tvg-name="Adn 40" tvg-logo="https://i.imgur.com/Og17U9N.png" group-title="MEXICO",Adn 40
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:a3afd164386a SOURCE:iptv-org-mx TOKEN:NO
+https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
+#EXTINF:-1 tvg-id="2b90e57c785c" tvg-name="Adn Tv" tvg-logo="https://i.imgur.com/AVfTwNw.png" group-title="MEXICO",Adn Tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:2b90e57c785c SOURCE:iptv-latam TOKEN:NO
+https://redirector.rudo.video/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/adntv/adntv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="e47965de2852" tvg-name="Azteca 7" tvg-logo="https://i.imgur.com/UtFXjIn.png" group-title="MEXICO",Azteca 7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:e47965de2852 SOURCE:iptv-org-mx TOKEN:NO
+http://187.245.231.226:8000/play/a0uz/index.m3u8
+#EXTINF:-1 tvg-id="2f935fa00d2f" tvg-name="Azteca Deportes Network" tvg-logo="https://match-images.icdb.tv/5913207f2494844101287828e87625eb.jpg" group-title="MEXICO",Azteca Deportes Network
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:2f935fa00d2f SOURCE:iptv-org-mx TOKEN:NO
+http://38.194.226.190:8000/play/a02r/index.m3u8
+#EXTINF:-1 tvg-id="3b316de7c46e" tvg-name="Azteca Honduras" tvg-logo="https://i.imgur.com/sxFh1dw.png" group-title="MEXICO",Azteca Honduras
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:3b316de7c46e SOURCE:iptv-latam TOKEN:NO
+https://mdstrm.com/live-stream-playlist/65a1d2fd7e7f14355550d570.m3u8
+#EXTINF:-1 tvg-id="35cc2a565003" tvg-name="Azteca Internacional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Azteca_Internacional_logo_2023.png" group-title="MEXICO",Azteca Internacional
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:35cc2a565003 SOURCE:iptv-org-mx TOKEN:NO
+http://167.249.23.102:8000/play/a0a3/index.m3u8
+#EXTINF:-1 tvg-id="1f9d20cd0e5e" tvg-name="Azteca Uno" tvg-logo="https://i.imgur.com/rRxgBtI.png" group-title="MEXICO",Azteca Uno
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:1f9d20cd0e5e SOURCE:iptv-org-mx TOKEN:NO
+http://38.44.109.41:8003/play/a033/index.m3u8
+#EXTINF:-1 tvg-id="fa7f85cea216" tvg-name="Azteca Uno +1" tvg-logo="https://i.imgur.com/rRxgBtI.png" group-title="MEXICO",Azteca Uno +1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:fa7f85cea216 SOURCE:iptv-org-mx TOKEN:NO
+https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
+#EXTINF:-1 tvg-id="418559155d9c" tvg-name="Cable Imagen Armstrong" tvg-logo="https://i.imgur.com/U9NuJQC.png" group-title="MEXICO",Cable Imagen Armstrong
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:418559155d9c SOURCE:iptv-latam TOKEN:NO
+https://stream.arcast.com.ar/casse/casse/playlist.m3u8
+#EXTINF:-1 tvg-id="2fb999708d50" tvg-name="Canal 14 Codazzi" tvg-logo="https://i.imgur.com/wNSUMhJ.png" group-title="MEXICO",Canal 14 Codazzi
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:2fb999708d50 SOURCE:iptv-latam TOKEN:NO
+https://eu1.servers10.com:8081/8056/index.m3u8
+#EXTINF:-1 tvg-id="36229b05ebef" tvg-name="Canal 14 Valle Alto Television" tvg-logo="https://i.imgur.com/I1eVjLs.jpeg" group-title="MEXICO",Canal 14 Valle Alto Television
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:36229b05ebef SOURCE:iptv-latam TOKEN:NO
+https://stmv1.voxtvhd.com.br/vavizacli/vavizacli/playlist.m3u8
+#EXTINF:-1 tvg-id="8a3a2884038f" tvg-name="Canal 22" tvg-logo="https://i.imgur.com/R4wXVxf.png" group-title="MEXICO",Canal 22
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:8a3a2884038f SOURCE:iptv-latam TOKEN:NO
+https://5f700d5b2c46f.streamlock.net/canal22/canal22/playlist.m3u8
+#EXTINF:-1 tvg-id="3b833d423d3b" tvg-name="Canal 22 Nacional" tvg-logo="https://i.imgur.com/6qiYvhe.png" group-title="MEXICO",Canal 22 Nacional
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:3b833d423d3b SOURCE:iptv-org-mx TOKEN:NO
+https://5fc584f3f19c9.streamlock.net/canal22/smil:canal22.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="daa2f5f76453" tvg-name="Canal 5" tvg-logo="https://i.imgur.com/uZdVSoW.png" group-title="MEXICO",Canal 5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:daa2f5f76453 SOURCE:iptv-org-mx TOKEN:NO
+http://45.181.87.106/CANAL5HD/index.m3u8
+#EXTINF:-1 tvg-id="daa2f5f76453" tvg-name="Canal 5" tvg-logo="https://i.imgur.com/IpYxSr1.png" group-title="MEXICO",Canal 5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:daa2f5f76453 SOURCE:iptv-latam TOKEN:NO
+https://tinyurl.com/canal5uy
+#EXTINF:-1 tvg-id="ea1b18d2ef61" tvg-name="Canal 5 Del Pueblo" tvg-logo="https://i.ibb.co/XzcYYMc/Canal-5-alcorta-ver.jpg" group-title="MEXICO",Canal 5 Del Pueblo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:ea1b18d2ef61 SOURCE:iptv-latam TOKEN:NO
+https://stmv4.voxtvhd.com.br/canal5pueblo/canal5pueblo/playlist.m3u8
+#EXTINF:-1 tvg-id="104ed5d3361e" tvg-name="Canal 5 El Lider" tvg-logo="https://i.imgur.com/4hEYFa9.png" group-title="MEXICO",Canal 5 El Lider
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:104ed5d3361e SOURCE:iptv-latam TOKEN:NO
+http://186.33.26.18:8000/play/a0s4/index.m3u8
+#EXTINF:-1 tvg-id="2e84ca4d238c" tvg-name="Canal 5 Puerto Montt" tvg-logo="https://i.imgur.com/pLobTRW.png" group-title="MEXICO",Canal 5 Puerto Montt
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:2e84ca4d238c SOURCE:iptv-latam TOKEN:NO
+https://5ff3d9babae13.streamlock.net/aufymdjpjf/aufymdjpjf/playlist.m3u8
+#EXTINF:-1 tvg-id="73ca3da43a7d" tvg-name="Canal 5 Santa Fe" tvg-logo="https://i.imgur.com/WX0esjQ.png" group-title="MEXICO",Canal 5 Santa Fe
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:73ca3da43a7d SOURCE:iptv-latam TOKEN:NO
+https://stream.arcast.com.ar/c5sf/c5sf/playlist.m3u8
+#EXTINF:-1 tvg-id="041cbebb6c5e" tvg-name="Canal 5 Tv Chepes" tvg-logo="https://i.imgur.com/AzEqroq.png" group-title="MEXICO",Canal 5 Tv Chepes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:041cbebb6c5e SOURCE:iptv-latam TOKEN:NO
+https://videostream.shockmedia.com.ar:19360/canal5alfatvchepes/canal5alfatvchepes.m3u8
+#EXTINF:-1 tvg-id="26763816612a" tvg-name="Canal 5 Tv Cozumel" tvg-logo="https://i.imgur.com/0nzNMuP.jpeg" group-title="MEXICO",Canal 5 Tv Cozumel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:26763816612a SOURCE:iptv-org-mx TOKEN:NO
+https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8
+#EXTINF:-1 tvg-id="c0a3fe60b675" tvg-name="Canal 5 Tv Max" tvg-logo="https://i.imgur.com/6oihaDM.png" group-title="MEXICO",Canal 5 Tv Max
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:c0a3fe60b675 SOURCE:iptv-latam TOKEN:NO
+https://tvmaxsa.com.py/hls/FB-430927919930380-0-AbzjnbAzAIR0NaFg.m3u8
+#EXTINF:-1 tvg-id="b27258734948" tvg-name="Canal 5 Xet-Tdt" tvg-logo="https://i.imgur.com/cBC2Jre.png" group-title="MEXICO",Canal 5 Xet-Tdt
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:b27258734948 SOURCE:iptv-org-mx TOKEN:NO
+http://45.5.118.152:8000/play/a03i/index.m3u8
+#EXTINF:-1 tvg-id="17b1a0e87b9b" tvg-name="Canal 50 Morteros" tvg-logo="https://i.imgur.com/IDhgBav.png" group-title="MEXICO",Canal 50 Morteros
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:17b1a0e87b9b SOURCE:iptv-latam TOKEN:NO
+https://online.coopmorteros.coop/canal50/vivo.m3u8
+#EXTINF:-1 tvg-id="54d965091d50" tvg-name="Canal 51" tvg-logo="https://i.imgur.com/xhVEEA1.png" group-title="MEXICO",Canal 51
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:54d965091d50 SOURCE:iptv-latam TOKEN:NO
+https://live.cn51hn.com/live/cn51.m3u8
+#EXTINF:-1 tvg-id="016b7212314e" tvg-name="Canal 56 Quiero Tv" tvg-logo="https://i.imgur.com/l9kDNld.jpeg" group-title="MEXICO",Canal 56 Quiero Tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:016b7212314e SOURCE:iptv-latam TOKEN:NO
+http://45.5.118.152:8000/play/a08z/index.m3u8
+#EXTINF:-1 tvg-id="2434dc1639d4" tvg-name="Canal Congreso" tvg-logo="https://i.imgur.com/erJDwtY.jpeg" group-title="MEXICO",Canal Congreso
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:2434dc1639d4 SOURCE:iptv-latam TOKEN:NO
+http://138.121.15.230:9002/CANAL-CONGRESO/index.m3u8
+#EXTINF:-1 tvg-id="a13df00537ca" tvg-name="Canal Del Congreso 45.1" tvg-logo="https://i.imgur.com/xAC6gQO.png" group-title="MEXICO",Canal Del Congreso 45.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:a13df00537ca SOURCE:iptv-org-mx TOKEN:NO
+https://ccstreaming.packet.mx/WebRTCAppEE/streams/45.1_kd5oiNTTWO0gEOFc431277834.m3u8
+#EXTINF:-1 tvg-id="138621072e01" tvg-name="Canal Once" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Canal_Once_logo_2025.png" group-title="MEXICO",Canal Once
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:138621072e01 SOURCE:iptv-org-mx TOKEN:NO
+https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
+#EXTINF:-1 tvg-id="b926319965f3" tvg-name="Canal Once Plus" tvg-logo="https://i.imgur.com/TYiMGUD.png" group-title="MEXICO",Canal Once Plus
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:b926319965f3 SOURCE:iptv-latam TOKEN:NO
+https://5e50264bd6766.streamlock.net/canal11ury/videocanal11ury/playlist.m3u8
+#EXTINF:-1 tvg-id="1d60c4af7fc1" tvg-name="Canal Parlamento Del Congreso De Jalisco" tvg-logo="https://i.imgur.com/fLpkHfZ.png" group-title="MEXICO",Canal Parlamento Del Congreso De Jalisco
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:1d60c4af7fc1 SOURCE:iptv-org-mx TOKEN:NO
+https://60417ddeaf0d9.streamlock.net/srtc/smil:srtc.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="a73b0465d61b" tvg-name="Concepcion Tv" tvg-logo="https://i.imgur.com/9k0yAxj.jpeg" group-title="MEXICO",Concepcion Tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:a73b0465d61b SOURCE:iptv-latam TOKEN:NO
+https://stream.blserver.cl/hls/ctv/index.m3u8
+#EXTINF:-1 tvg-id="0476dc13aff8" tvg-name="Delta Tv Canal 50" tvg-logo="https://imgur.com/Z1K1tyl.jpg" group-title="MEXICO",Delta Tv Canal 50
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:0476dc13aff8 SOURCE:iptv-latam TOKEN:NO
+https://fox.hostlagarto.com:8081/deltatv50/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="de9f10294c72" tvg-name="Disney Channel Latin America Mexico" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="MEXICO",Disney Channel Latin America Mexico
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:de9f10294c72 SOURCE:iptv-org-mx TOKEN:NO
+http://45.166.93.156:9999/play/a0f3/index.m3u8
+#EXTINF:-1 tvg-id="d9e413fb9c8a" tvg-name="E! Latin America Mexico" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png" group-title="MEXICO",E! Latin America Mexico
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:d9e413fb9c8a SOURCE:iptv-org-mx TOKEN:NO
+http://72.1.184.5:8089/play/a05d/index.m3u8
+#EXTINF:-1 tvg-id="e0de1c6c8193" tvg-name="Ecos Canal 57" tvg-logo="https://imgur.com/ccFwraQ.png" group-title="MEXICO",Ecos Canal 57
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:e0de1c6c8193 SOURCE:iptv-latam TOKEN:NO
+https://2-fss-2.streamhoster.com/pl_138/206532-6829872-1/playlist.m3u8
+#EXTINF:-1 tvg-id="31de98a15826" tvg-name="El 3 De Conce" tvg-logo="https://i.imgur.com/KvsrWyE.png" group-title="MEXICO",El 3 De Conce
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:31de98a15826 SOURCE:iptv-latam TOKEN:NO
+https://5ff3d9babae13.streamlock.net/xedkektnqj/xedkektnqj/playlist.m3u8
+#EXTINF:-1 tvg-id="1c8c709ea090" tvg-name="Espn Latin America Mexico" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="MEXICO",Espn Latin America Mexico
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:1c8c709ea090 SOURCE:iptv-org-mx TOKEN:NO
+https://lilac19.pontiscloud.com/live/gt/ESPN/index.m3u8
+#EXTINF:-1 tvg-id="676eb8d24123" tvg-name="Filmex" tvg-logo="https://i.imgur.com/Hiz2OyC.png" group-title="MEXICO",Filmex
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:676eb8d24123 SOURCE:iptv-org-mx TOKEN:NO
+https://filmex-filmex-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="1bd0387702aa" tvg-name="Filmex Clasico" tvg-logo="https://i.imgur.com/D3dj4mv.png" group-title="MEXICO",Filmex Clasico
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:1bd0387702aa SOURCE:iptv-org-mx TOKEN:NO
+https://filmex-filmexclasico-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="fe7485000adc" tvg-name="Foro" tvg-logo="https://www.nmas.com.mx/_next/image/?url=%2Fimages%2Fn-foro.jpg&w=1920&q=75" group-title="MEXICO",Foro
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:fe7485000adc SOURCE:youtube TOKEN:NO
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1795859488/ei/wE8Ka6PSD7iO2_gPwZXuoQc/ip/201.165.130.198/id/d0gNXCfMUik.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr9---sn-2o9gv5-5a.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/gcr/mx/ss/1/ssa/1/bui/AZFAFb-x7cyJxWlbpBTna_vUMumGvIbYCFHkverd3u3I4ZR9XijhpNszEvOzotMORyrnR38IutTtVI0X/spc/nfZ8Znuw1H9_K-IF3yihb0Kz3YLTXmMke4FW4vR3C6Yrcy4FaficWcPkGNzZ/vprv/1/reg/0/playlist_type/DVR/hcs/ir/initcwndbps/363625/met/1795837888,/mh/PD/mm/44/mn/sn-2o9gv5-5a/ms/lva/mv/m/mvi/9/pl/24/rmhost/rr11---sn-2o9gv5-5a.googlevideo.com/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116,52338435/mt/1795837474/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,gcr,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRgIhAOf3C8lp51A8J1ZSy2x8cViLfQTTbOVore1PMFk2Xc9BAiEA54qPQxPCFj8OdhMNNK0SIJNOVD_jgIYCzID-6nH5XmE%3D/lsparams/hls_chunk_host,hcs,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rmhost,rms/lsig/APaTxxMwRgIhAJCKAlFwRQSzmbk9OopMMCP9exgzcPE2TrO7f2mF9M5YAiEA9yKPbZabKIc8V3MvfOxyLZKghz4ozwuhuDwS_cn0S8c%3D/playlist/index.m3u8
+#EXTINF:-1 tvg-id="a23a30c33840" tvg-name="Foro Tv" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTarTiQHz2Pl0Bpx9g7JV_eaz4V4f61wtGyRw&s" group-title="MEXICO",Foro Tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:a23a30c33840 SOURCE:iptv-latam TOKEN:NO
+https://mc.servidor.stream:19360/8274/8274.m3u8
+#EXTINF:-1 tvg-id="3a68671cf2d3" tvg-name="Imagen Fm 105.1" tvg-logo="https://i.ibb.co/C9zjz9p/343159606-190989583743350-3489987129696505785-n.jpg" group-title="MEXICO",Imagen Fm 105.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:3a68671cf2d3 SOURCE:iptv-latam TOKEN:NO
+https://streaming.imagenfm105-1.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="b5fc0e0aa250" tvg-name="Imagen Tv" tvg-logo="https://i.imgur.com/lKrRvtS.png" group-title="MEXICO",Imagen Tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:b5fc0e0aa250 SOURCE:iptv-org-mx TOKEN:NO
+https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
+#EXTINF:-1 tvg-id="b56d788b0d6b" tvg-name="Imagen Universal Tv" tvg-logo="https://i.imgur.com/DP6HmDV.png" group-title="MEXICO",Imagen Universal Tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:b56d788b0d6b SOURCE:iptv-latam TOKEN:NO
+https://imagenuniversaltv.net:3771/live/iutvlive.m3u8
+#EXTINF:-1 tvg-id="b092c36c2aed" tvg-name="Jacal Canal 5" tvg-logo="https://i.imgur.com/k1oW0C6.png" group-title="MEXICO",Jacal Canal 5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:b092c36c2aed SOURCE:iptv-latam TOKEN:NO
+https://stream.oursnetworktv.com/latin/jacaltv/playlist.m3u8
+#EXTINF:-1 tvg-id="701de93ed49e" tvg-name="Las Estrellas" tvg-logo="https://i.imgur.com/g5ShxZ7.png" group-title="MEXICO",Las Estrellas
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:701de93ed49e SOURCE:iptv-org-mx TOKEN:NO
+https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
+#EXTINF:-1 tvg-id="d358e8f75bfd" tvg-name="Las Estrellas Latin America" tvg-logo="https://i.imgur.com/g5ShxZ7.png" group-title="MEXICO",Las Estrellas Latin America
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:d358e8f75bfd SOURCE:iptv-latam TOKEN:NO
+http://15.204.246.24:8080/LasEstrellasHD/index.m3u8
+#EXTINF:-1 tvg-id="5ddd830a45b1" tvg-name="Lifetime Latin America Mexico" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="MEXICO",Lifetime Latin America Mexico
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:5ddd830a45b1 SOURCE:iptv-org-mx TOKEN:NO
+https://streaming.onnethn.com/LIFETIME/index.m3u8
+#EXTINF:-1 tvg-id="0b11c8407423" tvg-name="Luna Tv Canal 53" tvg-logo="https://i.imgur.com/EvX5aqI.png" group-title="MEXICO",Luna Tv Canal 53
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:0b11c8407423 SOURCE:iptv-latam TOKEN:NO
+https://tv.wracanal10.com:3671/live/lunatvcanal53live.m3u8
+#EXTINF:-1 tvg-id="2fbd163c7ad4" tvg-name="Mexiquense Tv" tvg-logo="https://i.imgur.com/iVfzakA.png" group-title="MEXICO",Mexiquense Tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:2fbd163c7ad4 SOURCE:iptv-org-mx TOKEN:NO
+https://5e50264bd6766.streamlock.net/mexiquense/videomexiquense/playlist.m3u8
+#EXTINF:-1 tvg-id="d824b9333c86" tvg-name="Milenio Television" tvg-logo="https://i.imgur.com/TG1T5Oh.png" group-title="MEXICO",Milenio Television
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:d824b9333c86 SOURCE:iptv-org-mx TOKEN:NO
+https://jmp2.uk/plu-652e922db4b047000825f975.m3u8
+#EXTINF:-1 tvg-id="1e6639421780" tvg-name="Multimedios Bajio" tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="MEXICO",Multimedios Bajio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:1e6639421780 SOURCE:iptv-org-mx TOKEN:NO
+https://mdstrm.com/live-stream-playlist/5d4b0fec848918070128c8cb.m3u8
+#EXTINF:-1 tvg-id="617bce0eb65b" tvg-name="Multimedios Cdmx" tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="MEXICO",Multimedios Cdmx
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:617bce0eb65b SOURCE:iptv-org-mx TOKEN:NO
+https://mdstrm.com/live-stream-playlist/5f2d9d6ff17144074bd8a284.m3u8
+#EXTINF:-1 tvg-id="a49c8cacfd9a" tvg-name="Multimedios Ciudad Juarez" tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="MEXICO",Multimedios Ciudad Juarez
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:a49c8cacfd9a SOURCE:iptv-org-mx TOKEN:NO
+https://mdstrm.com/live-stream-playlist/5d9e440d675235586a92be7f.m3u8
+#EXTINF:-1 tvg-id="b4ff1291a716" tvg-name="Multimedios Guadalajara" tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="MEXICO",Multimedios Guadalajara
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:b4ff1291a716 SOURCE:iptv-org-mx TOKEN:NO
+https://mdstrm.com/live-stream-playlist/5c54d38ca392a5119bb0aa0d.m3u8
+#EXTINF:-1 tvg-id="f9ca6dcb6c92" tvg-name="Multimedios Laguna" tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="MEXICO",Multimedios Laguna
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:f9ca6dcb6c92 SOURCE:iptv-org-mx TOKEN:NO
+https://mdstrm.com/live-stream-playlist/57bf686a61ff39e1085d43e1.m3u8
+#EXTINF:-1 tvg-id="d7a1b466dbe7" tvg-name="Multimedios Monterrey" tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="MEXICO",Multimedios Monterrey
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:d7a1b466dbe7 SOURCE:iptv-org-mx TOKEN:NO
+https://mdstrm.com/live-stream-playlist/57b4dbf5dbbfc8f16bb63ce1.m3u8
+#EXTINF:-1 tvg-id="6a8a08069f02" tvg-name="Multimedios Puebla" tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="MEXICO",Multimedios Puebla
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:6a8a08069f02 SOURCE:iptv-org-mx TOKEN:NO
+https://mdstrm.com/live-stream-playlist/5d56ed29c92dd106ff01543b.m3u8
+#EXTINF:-1 tvg-id="304ce982e772" tvg-name="Multimedios Saltillo" tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="MEXICO",Multimedios Saltillo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:304ce982e772 SOURCE:iptv-org-mx TOKEN:NO
+https://mdstrm.com/live-stream-playlist/5d5d51a4e9a40e25f4a0332c.m3u8
+#EXTINF:-1 tvg-id="2b761deebafd" tvg-name="Nuestra Imagen Tv" tvg-logo="https://i.imgur.com/sknLXZI.jpeg" group-title="MEXICO",Nuestra Imagen Tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:2b761deebafd SOURCE:iptv-latam TOKEN:NO
+https://live.tvcontrolcp.com:1936/tvnitelevision/tvnitelevision/playlist.m3u8
+#EXTINF:-1 tvg-id="e406f463b262" tvg-name="Pluto Tv A La Mexicana" tvg-logo="https://images.pluto.tv/channels/5dfcde52d28b09000a42d7a2/colorLogoPNG.png" group-title="MEXICO",Pluto Tv A La Mexicana
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:e406f463b262 SOURCE:iptv-latam TOKEN:NO
+https://jmp2.uk/plu-5dfcde52d28b09000a42d7a2.m3u8
+#EXTINF:-1 tvg-id="f2c3773b169d" tvg-name="Pluto Tv Novelas De Mexico" tvg-logo="https://images.pluto.tv/channels/6474a7958e3c0a0008b97cae/colorLogoPNG_1765475296297.png" group-title="MEXICO",Pluto Tv Novelas De Mexico
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:f2c3773b169d SOURCE:iptv-latam TOKEN:NO
+https://jmp2.uk/plu-6474a7958e3c0a0008b97cae.m3u8
+#EXTINF:-1 tvg-id="b066ce76c3a9" tvg-name="Pluto Tv Nuestro Cine" tvg-logo="https://images.pluto.tv/channels/5defde6d6c07b50009cf0757/colorLogoPNG.png" group-title="MEXICO",Pluto Tv Nuestro Cine
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:b066ce76c3a9 SOURCE:iptv-latam TOKEN:NO
+https://jmp2.uk/plu-5defde6d6c07b50009cf0757.m3u8
+#EXTINF:-1 tvg-id="04957e9b46e0" tvg-name="Presumiendo Mexico" tvg-logo="https://i.imgur.com/bFG4Rqz.png" group-title="MEXICO",Presumiendo Mexico
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:04957e9b46e0 SOURCE:iptv-org-mx TOKEN:NO
+https://60417ddeaf0d9.streamlock.net/telemetrika/smil:telemetrika.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="d8d823c72b58" tvg-name="Rtv Canal 57" tvg-logo="https://i.imgur.com/tnOGWqL.png" group-title="MEXICO",Rtv Canal 57
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:d8d823c72b58 SOURCE:iptv-latam TOKEN:NO
+https://stream.giostreaming.app/rtvcanal57/rtvcanal57.m3u8
+#EXTINF:-1 tvg-id="a00593671ef9" tvg-name="Teleonce" tvg-logo="https://i.imgur.com/Crt3P4N.png" group-title="MEXICO",Teleonce
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:a00593671ef9 SOURCE:iptv-latam TOKEN:NO
+https://live.11-cdn.com/TeleOnce/3fc63fe00050c646635f16b071cd33e2.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="627ef7a12ba1" tvg-name="Televiaducto Canal 14" tvg-logo="https://i.imgur.com/M9A6hqR.png" group-title="MEXICO",Televiaducto Canal 14
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:627ef7a12ba1 SOURCE:iptv-latam TOKEN:NO
+https://stream.castr.com/5ec16b5935bd933ad25fdd37/live_a193cbb0a9f711f199075bad3dcd9dda/index.fmp4.m3u8
+#EXTINF:-1 tvg-id="b43fc305a31a" tvg-name="The Pet Collective Mexico" tvg-logo="https://i.imgur.com/yH7n2dF.png" group-title="MEXICO",The Pet Collective Mexico
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:b43fc305a31a SOURCE:iptv-org-mx TOKEN:NO
+https://the-pet-collective-international-mx.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="9880fb39f7d7" tvg-name="Tlnovelas Mexico" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/62/Tlnovelas_logo_2021.png" group-title="MEXICO",Tlnovelas Mexico
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:9880fb39f7d7 SOURCE:iptv-org-mx TOKEN:NO
+http://167.249.23.102:8000/play/a0g8/index.m3u8
+#EXTINF:-1 tvg-id="88dff15c2649" tvg-name="Tv Sur Canal 14" tvg-logo="https://i.imgur.com/OpHYYZA.png" group-title="MEXICO",Tv Sur Canal 14
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:88dff15c2649 SOURCE:iptv-latam TOKEN:NO
+https://k20.usastreams.com:8081/tvsur/index.m3u8
+#EXTINF:-1 tvg-id="b362356e4ff7" tvg-name="Warner Channel Mexico" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png" group-title="MEXICO",Warner Channel Mexico
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#CUID:b362356e4ff7 SOURCE:iptv-org-mx TOKEN:NO
+http://15.204.246.24:8080/WarnerChannelHD/index.m3u8
