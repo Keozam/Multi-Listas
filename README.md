@@ -1,31 +1,33 @@
-# Repo Universal - Metele cualquier pagina
+# Multi-Listas - Solo Paginas
 
-## Como meter una pagina nueva - SOLO EDITAS SOURCES
-En `generate_playlists.py` busca `SOURCES` y agrega 1 linea:
+Repo que saca video de paginas web y genera una lista.
 
-```python
-{"url": "https://TU-PAGINA.com/lista.m3u", "tipo": "auto", "nombre": "mi-lista"},
-{"url": "https://TU-PAGINA.com/pagina.html", "tipo": "html", "nombre": "mi-pagina"},
-{"url": "https://TU-PAGINA.com/lista.txt", "tipo": "txt", "nombre": "mi-txt"},
-{"url": "https://TU-PAGINA.com/api.json", "tipo": "json", "nombre": "mi-json"},
-{"url": "https://www.youtube.com/@Canal/live", "tipo": "youtube", "nombre": "canal-yt"},
-```
+## Como funciona
 
-`tipo: auto` = el script adivina solo. Si es .m3u, .txt, .json o HTML, lo agarra.
+1. Metes tus paginas en paginas.txt, una por linea
+2. generate_playlists.py abre cada pagina en un navegador y caza el .m3u8
+3. Genera lista.m3u con CUID fijo para que xTeVe no te lo mueva
 
-## Que hace con una pagina HTML?
-Entra a la pagina, busca TODOS los links que terminen en .m3u8 / .m3u / .mpd, aunque esten escondidos en el JavaScript, y te los convierte en canales.
+## Archivos
 
-Ejemplo: si metes una pagina que tiene un reproductor con un .m3u8 adentro, te lo saca.
+- paginas.txt - Aqui metes tus paginas
+- generate_playlists.py - El que genera la lista
+- lista.m3u - Tu lista final, nombre general
 
-## Para tu 22.2
-No la metas como pagina web, metela como canal fijo:
-```python
-STATIC_CHANNELS = [
-  {"name": "MX Nuestro Cine 22.2", "url": "http://192.168.10.251:8080/22-2", "group": "CINE"},
-]
-```
-Esa es tu antena, no se cae.
+## Como meter una pagina nueva
 
-## Aviso de YouTube
-YouTube en GitHub Actions se bloquea. Los canales de YouTube solo jalan bien si corres el workflow en tu PC con self-hosted runner. En GitHub te va a dar error y es normal.
+1. Abre paginas.txt
+2. Agrega una linea, ejemplo:
+https://www.canal22.org.mx/mx_nuestro_cine.html
+3. Commit y corre el workflow
+
+## URL para xTeVe / XUI
+
+https://raw.githubusercontent.com/Keozam/Multi-Listas/main/lista.m3u
+
+## CUID
+
+Cada canal tiene un tvg-id fijo, ejemplo:
+tvg-id="mx.nuestro.cine.22.2"
+
+Aunque el link cambie cada hora por el token, el CUID no cambia y xTeVe lo reconoce como el mismo canal.
