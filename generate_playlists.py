@@ -11,7 +11,7 @@ Soporta:
 COMO METER UNA PAGINA NUEVA:
 Solo agregala en SOURCES, no tienes que tocar nada mas.
 """
-import re, hashlib, json, requests
+import re, hashlib, json, requests, pathlib
 from urllib.parse import urljoin
 
 HEADERS = {"User-Agent": "Mozilla/5.0"}
