@@ -82,7 +82,7 @@ for nombre, grupo, logo, cuid, page_url in canales:
     elegido = elegir_m3u8(m3u8s)
     if elegido:
         print(f"  ENCONTRADO {nombre} -> {elegido}", flush=True)
-        salida.append(f'#EXTINF:-1 tvg-id="{cuid}" tvg-name="{nombre}" tvg-logo="{logo}" group-title="{grupo}",{nombre}')
+        salida.append(f'#EXTINF:-1 tvg-id="{cuid}" tvg-name="{nombre}" tvg-logo="{logo}" group-title="{grupo}" CUID="{cuid}",{nombre}')
         salida.append(elegido)
         ok += 1
     else:
