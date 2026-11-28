@@ -4,32 +4,26 @@
 Nuestro Cine 22.2 | PAGINAS | https://logo.clearbit.com/canal22.org.mx | nuestro.cine.22.2
 https://www.canal22.org.mx/mx_nuestro_cine.html
 
-Latina TV | PAGINAS | https://logo.clearbit.com/canal26.com | latina.tv
+Latina TV | MULTILISTAS | https://logo.clearbit.com/canal26.com | latinatv
 https://www.canal26.com/latinatv/
 
-MusicTop | PAGINAS | https://logo.clearbit.com/canal26.com | musictop
+MusicTop | MULTILISTAS  | https://logo.clearbit.com/canal26.com | musictop
 https://www.canal26.com/musictop/
 
-El Canal de la Musica | PAGINAS | https://logo.clearbit.com/cronica.com.ar | el.canal.de.la.musica
+CM | MULTILISTAS  | https://logo.clearbit.com/cronica.com.ar | CM
 https://www.cronica.com.ar/elcanaldemusica/cm-en-vivo/
 
-El Financiero TV | PAGINAS | https://logo.clearbit.com/elfinanciero.com.mx | el.financiero.tv
+El Financiero TV | MULTILISTAS  | https://logo.clearbit.com/elfinanciero.com.mx | ElFinanciero
 https://www.elfinanciero.com.mx/tv/
 
-Ent Channel | PAGINAS | https://logo.clearbit.com/40mediagroup.com | 40media.ent.channel
+Ent Channel | MULTILISTAS  | https://logo.clearbit.com/40mediagroup.com | EntChannel
 https://www.40mediagroup.com/canales/ent-channel/
 
-Ent Movies | PAGINAS | https://logo.clearbit.com/40mediagroup.com | 40media.ent.movies
+Ent Movies | MULTILISTAS  | https://logo.clearbit.com/40mediagroup.com | EntMovies 
 https://www.40mediagroup.com/canales/ent-movies/
 
-Ent Family | PAGINAS | https://logo.clearbit.com/40mediagroup.com | 40media.ent.family
+Ent Family | MULTILISTAS  | https://logo.clearbit.com/40mediagroup.com | EntFamily
 https://www.40mediagroup.com/canales/ent-family/
 
-Ent Comedy | PAGINAS | https://logo.clearbit.com/40mediagroup.com | 40media.ent.comedy
-https://www.40mediagroup.com/canales/ent-comedy/
-
-Ent Family | PAGINAS | https://logo.clearbit.com/40mediagroup.com | 40media.ent.family
-https://www.40mediagroup.com/canales/ent-family/
-
-Ent Comedy | PAGINAS | https://logo.clearbit.com/40mediagroup.com | 40media.ent.comedy
+Ent Comedy | MULTILISTAS  | https://logo.clearbit.com/40mediagroup.com | EntComedy
 https://www.40mediagroup.com/canales/ent-comedy/
