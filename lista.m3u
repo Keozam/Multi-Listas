@@ -1,3 +1,19 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="mx.nuestro.cine.22.2" tvg-name="MX Nuestro Cine 22.2" group-title="CINE",MX Nuestro Cine 22.2
+#EXTINF:-1 tvg-id="pagina.1.canal22-org-mx-mx-nuestro-cine-html" tvg-name="Pagina 1 - canal22-org-mx-mx-nuestro-cine-html" group-title="PAGINAS",Pagina 1 - canal22-org-mx-mx-nuestro-cine-html
 https://5fc584f3f19c9.streamlock.net/canal222/videocanal222/playlist.m3u8
+#EXTINF:-1 tvg-id="pagina.2.canal26-com-latinatv" tvg-name="Pagina 2 - canal26-com-latinatv" group-title="PAGINAS",Pagina 2 - canal26-com-latinatv
+https://g1.proy-slo.transport.edge-access.net/a06/ngrp:latinatv-100188_all/Playlist.m3u8?sense=true
+#EXTINF:-1 tvg-id="pagina.3.canal26-com-musictop" tvg-name="Pagina 3 - canal26-com-musictop" group-title="PAGINAS",Pagina 3 - canal26-com-musictop
+https://g4.vxral-hor.transport.edge-access.net/a01/ngrp:musictop-100188_all/Playlist.m3u8?sense=true
+#EXTINF:-1 tvg-id="pagina.4.cronica-com-ar-elcanaldelamusica-cm-en-v" tvg-name="Pagina 4 - cronica-com-ar-elcanaldelamusica-cm-en-v" group-title="PAGINAS",Pagina 4 - cronica-com-ar-elcanaldelamusica-cm-en-v
+https://g3.vxral-slo.transport.edge-access.net/b08/ngrp:CM_CanaldelaMusica-100044_all/Playlist.m3u8?sense=true
+#EXTINF:-1 tvg-id="pagina.6.elfinanciero-com-mx-tv" tvg-name="Pagina 6 - elfinanciero-com-mx-tv" group-title="PAGINAS",Pagina 6 - elfinanciero-com-mx-tv
+https://dmxleo.dailymotion.com/cdn/manifest/video/x90qe0k.m3u8?bs=1&rid=0&cookie_sync_ab_gk=1&reader_gdpr_flag=0&reader_gdpr_consent=&gdpr_binary_consent=opt-out&gdpr_comes_from_infopack=0&reader_us_privacy=1YNY&gpp_pl=DBABLA%7EBVQqAAAAAWA&gpp_pls=7&eb=https%3A%2F%2Fwww.elfinanciero.com.mx%2F
+#EXTINF:-1 tvg-id="pagina.9.40mediagroup-com-canales-ent-channel" tvg-name="Pagina 9 - 40mediagroup-com-canales-ent-channel" group-title="PAGINAS",Pagina 9 - 40mediagroup-com-canales-ent-channel
+https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-id="pagina.10.40mediagroup-com-canales-ent-movies" tvg-name="Pagina 10 - 40mediagroup-com-canales-ent-movies" group-title="PAGINAS",Pagina 10 - 40mediagroup-com-canales-ent-movies
+https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-id="pagina.11.40mediagroup-com-canales-ent-family" tvg-name="Pagina 11 - 40mediagroup-com-canales-ent-family" group-title="PAGINAS",Pagina 11 - 40mediagroup-com-canales-ent-family
+https://cdn.40mediagroup.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-id="pagina.12.40mediagroup-com-canales-ent-comedy" tvg-name="Pagina 12 - 40mediagroup-com-canales-ent-comedy" group-title="PAGINAS",Pagina 12 - 40mediagroup-com-canales-ent-comedy
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
