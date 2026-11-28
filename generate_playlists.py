@@ -1,131 +1,94 @@
-import re
-import requests
+import re, sys, time, requests
 from playwright.sync_api import sync_playwright
 
-# Elegir 720p - ni borroso ni pesado, con fallback
-def elegir_720p(master_url, contenido_m3u8):
-    variantes = re.findall(r'#EXT-X-STREAM-INF:.?RESOLUTION=(\d+)x(\d+).?\n([^\n]+\.m3u8)', contenido_m3u8)
-    if not variantes:
-        return master_url
+print("=== ARRANCA SCRIPT ===", flush=True)
 
-    lista = []
-    for w, h, link in variantes:
-        link = link.strip()
-        if link.startswith("http"):
-            url_completo = link
-        else:
-            url_completo = master_url.rsplit("/", 1)[0] + "/" + link
-        lista.append((int(h), url_completo))
+# Leer paginas.txt
+try:
+    with open("paginas.txt", encoding="utf-8", errors="ignore") as f:
+        lineas = [l.strip() for l in f.readlines()]
+except Exception as e:
+    print(f"ERROR LEYENDO paginas.txt: {e}", flush=True)
+    sys.exit(1)
 
-    # 1. Si hay 720p exacto, ese mero
-    for h, url in lista:
-        if h == 720:
-            return url
+print(f"Total lineas en paginas.txt: {len(lineas)}", flush=True)
+# Quitar las 2 primeras de NO EDITAR
+lineas = lineas[2:]
+print(f"Lineas despues de quitar 2 de encabezado: {len(lineas)}", flush=True)
 
-    # 2. Si no hay 720p, el mas alto menor a 720 (540p, 480p)
-    menores = [x for x in lista if x[0] < 720]
-    if menores:
-        menores.sort(key=lambda x: x[0], reverse=True)
-        return menores[0][1]
-
-    # 3. Si solo hay mayores, el menor de los mayores (1080p)
-    mayores = [x for x in lista if x[0] > 720]
-    if mayores:
-        mayores.sort(key=lambda x: x[0])
-        return mayores[0][1]
-
-    return master_url
-
-def es_url_limpia(url):
-    url_low = url.lower()
-    # Filtra los que dan problema: token, dailymotion, etc.
-    if "dailymotion" in url_low:
-        return False
-    if "token=" in url_low and "streamlock" not in url_low:
-        return False
-    if ".m3u8" not in url_low:
-        return False
-    return True
-
-def buscar_m3u8(pagina_url):
-    encontrados = []
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        page = browser.new_page()
-        # Escucha todas las peticiones .m3u8
-        def on_request(request):
-            if ".m3u8" in request.url:
-                encontrados.append(request.url)
-        page.on("request", on_request)
-        try:
-            page.goto(pagina_url, timeout=60000)
-            page.wait_for_timeout(8000)
-        except Exception as e:
-            print(f"Error cargando {pagina_url}: {e}")
-        browser.close()
-    # Quita duplicados, deja solo limpios
-    limpios = []
-    for u in encontrados:
-        if es_url_limpia(u) and u not in limpios:
-            limpios.append(u)
-    return limpios
-
-def main():
-    # Lee paginas.txt - Formato:
-    # Nombre | Grupo | Logo | CUID
-    # https://pagina...
-    with open("paginas.txt", encoding="utf-8") as f:
-        lineas = [l.strip() for l in f if l.strip() and not l.strip().startswith("#")]
-
-    canales = []
-    for i in range(0, len(lineas), 2):
-        if i + 1 >= len(lineas):
-            break
-        info = lineas[i]
-        url_pagina = lineas[i + 1]
-
-        partes = [x.strip() for x in info.split("|")]
-        nombre = partes[0] if len(partes) > 0 else "Sin nombre"
+canales = []
+i = 0
+while i < len(lineas):
+    if not lineas[i] or lineas[i].startswith("#"):
+        i += 1
+        continue
+    if "|" in lineas[i]:
+        partes = [p.strip() for p in lineas[i].split("|")]
+        # Formato: Nombre | Grupo | Logo | CUID
+        nombre = partes[0]
         grupo = partes[1] if len(partes) > 1 else "MULTILISTAS"
         logo = partes[2] if len(partes) > 2 else ""
-        if len(partes) > 3 and partes[3]:
-            cuid = partes[3]
-        else:
-            cuid = re.sub(r'[^a-z0-9_.-]', '', nombre.lower()).strip('.')
-
-        print(f"Procesando {nombre} - {url_pagina}")
-        lista_m3u8 = buscar_m3u8(url_pagina)
-
-        if not lista_m3u8:
-            print(f"NO SE ENCONTRO M3U8 {nombre}")
-            continue
-
-        url = lista_m3u8[0]
-
-        # Bajar el master para elegir 720p
-        try:
-            r = requests.get(url, timeout=15)
-            url = elegir_720p(url, r.text)
-        except Exception as e:
-            print(f"No se pudo elegir 720p para {nombre}, se deja el original: {e}")
-            pass
-
-        print(f"ENCONTRADO {nombre} -> {url}")
+        cuid = partes[3] if len(partes) > 3 else nombre.lower().replace(" ", ".")
+        # Siguiente linea es la URL
+        url = lineas[i+1].strip() if i+1 < len(lineas) else ""
+        print(f"LEIDO: {nombre} | {grupo} | {cuid} | {url}", flush=True)
         canales.append((nombre, grupo, logo, cuid, url))
+        i += 2
+    else:
+        i += 1
 
-    # Escribe lista.m3u
-    with open("lista.m3u", "w", encoding="utf-8") as f:
-        f.write("#EXTM3U\n")
-        for nombre, grupo, logo, cuid, url in canales:
-            f.write(f'#EXTINF:-1 tvg-id="{cuid}" tvg-name="{nombre}" tvg-logo="{logo}" group-title="{grupo}",{nombre}\n')
-            f.write(f"{url}\n")
+print(f"TOTAL CANALES A PROCESAR: {len(canales)}", flush=True)
 
-    print(f"GUARDADO lista.m3u con {len(canales)} de {len(lineas)//2} paginas")
+def elegir_m3u8(urls):
+    # Filtrar basura
+    urls = [u for u in urls if ".m3u8" in u and "dailymotion" not in u.lower() and "token" not in u.lower()]
+    if not urls:
+        return None
+    # Preferir 720p, si no, el mas cercano por abajo
+    def score(u):
+        m = re.search(r'(\d{3,4})p', u)
+        if m:
+            h = int(m.group(1))
+            return (0 if h <= 720 else 1, -h if h <= 720 else h)
+        return (2, 0)
+    urls.sort(key=score)
+    return urls[0]
 
-    # Resumen para el log
-    with open("resumen.txt", "w", encoding="utf-8") as f:
-        f.write(f"Canales OK: {len(canales)} de {len(lineas)//2}\n")
-        for nombre, grupo, logo, cuid, url in canales:
-            f.write(f"{nombre} | {grupo} | {cuid} | {url}\n")
+def sacar_m3u8(page_url):
+    encontrados = []
+    try:
+        with sync_playwright() as p:
+            b = p.chromium.launch(headless=True)
+            pg = b.new_page()
+            def on_resp(resp):
+                u = resp.url
+                if ".m3u8" in u:
+                    encontrados.append(u)
+            pg.on("response", on_resp)
+            pg.goto(page_url, timeout=30000)
+            pg.wait_for_timeout(8000)
+            b.close()
+    except Exception as e:
+        print(f"  Playwright fallo: {e}", flush=True)
+    return encontrados
 
-    main()
+salida = ["#EXTM3U"]
+ok = 0
+for nombre, grupo, logo, cuid, page_url in canales:
+    print(f"\nProcesando {nombre}...", flush=True)
+    print(f"  Pagina: {page_url}", flush=True)
+    m3u8s = sacar_m3u8(page_url)
+    print(f"  Encontrados: {len(m3u8s)}", flush=True)
+    elegido = elegir_m3u8(m3u8s)
+    if elegido:
+        print(f"  ENCONTRADO {nombre} -> {elegido}", flush=True)
+        salida.append(f'#EXTINF:-1 tvg-id="{cuid}" tvg-name="{nombre}" tvg-logo="{logo}" group-title="{grupo}",{nombre}')
+        salida.append(elegido)
+        ok += 1
+    else:
+        print(f"  NO SE ENCONTRO M3U8 para {nombre}", flush=True)
+
+with open("lista.m3u", "w", encoding="utf-8") as f:
+    f.write("\n".join(salida) + "\n")
+
+print(f"\n=== GUARDADO lista.m3u con {ok} de {len(canales)} paginas ===", flush=True)
