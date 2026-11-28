@@ -1,10 +1,35 @@
+-- DO NOT EDIT THE FIRST 2 LINES
+-- FORMAT: <channel name> | <group name> | <logo> | <tvg-id>
+
+Nuestro Cine 22.2 | PAGINAS | https://logo.clearbit.com/canal22.org.mx | nuestro.cine.22.2
 https://www.canal22.org.mx/mx_nuestro_cine.html
+
+Latina TV | PAGINAS | https://logo.clearbit.com/canal26.com | latina.tv
 https://www.canal26.com/latinatv/
+
+MusicTop | PAGINAS | https://logo.clearbit.com/canal26.com | musictop
 https://www.canal26.com/musictop/
-https://www.cronica.com.ar/elcanaldelamusica/cm-en-vivo/
+
+El Canal de la Musica | PAGINAS | https://logo.clearbit.com/cronica.com.ar | el.canal.de.la.musica
+https://www.cronica.com.ar/elcanaldemusica/cm-en-vivo/
+
+El Financiero TV | PAGINAS | https://logo.clearbit.com/elfinanciero.com.mx | el.financiero.tv
 https://www.elfinanciero.com.mx/tv/
+
+40 Media Ent Channel | PAGINAS | https://logo.clearbit.com/40mediagroup.com | 40media.ent.channel
 https://www.40mediagroup.com/canales/ent-channel/
+
+40 Media Ent Movies | PAGINAS | https://logo.clearbit.com/40mediagroup.com | 40media.ent.movies
 https://www.40mediagroup.com/canales/ent-movies/
+
+40 Media Ent Family | PAGINAS | https://logo.clearbit.com/40mediagroup.com | 40media.ent.family
 https://www.40mediagroup.com/canales/ent-family/
+
+40 Media Ent Comedy | PAGINAS | https://logo.clearbit.com/40mediagroup.com | 40media.ent.comedy
 https://www.40mediagroup.com/canales/ent-comedy/
-https://tubitv.com/es-mx/live/400000122/fox-en-tubi
+
+40 Media Ent Family | PAGINAS | https://logo.clearbit.com/40mediagroup.com | 40media.ent.family
+https://www.40mediagroup.com/canales/ent-family/
+
+40 Media Ent Comedy | PAGINAS | https://logo.clearbit.com/40mediagroup.com | 40media.ent.comedy
+https://www.40mediagroup.com/canales/ent-comedy/
