@@ -24,5 +24,6 @@ jobs:
           git config user.name "github-actions"
           git config user.email "github-actions@github.com"
           git add lista.m3u
-          git commit -m "Auto update 22.2" || echo "Sin cambios"
+          git commit -m "Auto update lista" || echo "Sin cambios"
+          git pull --rebase origin main
           git push
