@@ -24,7 +24,8 @@ async def main():
     if encontrados:
         with open("lista.m3u", "w", encoding="utf-8") as f:
             f.write("#EXTM3U\n")
-            f.write(f'#EXTINF:-1 tvg-name="MX Nuestro Cine 22.2" group-title="CINE",MX Nuestro Cine 22.2\n{encontrados[0]}\n')
+            f.write('#EXTINF:-1 tvg-id="mx.nuestro.cine.22.2" tvg-name="MX Nuestro Cine 22.2" group-title="CINE",MX Nuestro Cine 22.2\n')
+            f.write(encontrados[0] + "\n")
         print("GUARDADO lista.m3u")
     else:
         print("NO SE ENCONTRO M3U8")
