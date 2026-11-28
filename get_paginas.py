@@ -25,7 +25,7 @@ async def main():
         with open("canal22_22_2.m3u", "w", encoding="utf-8") as f:
             f.write("#EXTM3U\n")
             f.write(f'#EXTINF:-1 tvg-name="MX Nuestro Cine 22.2" group-title="CINE",MX Nuestro Cine 22.2\n{encontrados[0]}\n')
-        print("GUARDADO canal22_22_2.m3u")
+        print("GUARDADO listas.m3u")
     else:
         print("NO SE ENCONTRO M3U8")
 
