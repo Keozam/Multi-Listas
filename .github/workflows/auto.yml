@@ -23,6 +23,6 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@github.com"
-          git add canal22_22_2.m3u
+          git add lista.m3u
           git commit -m "Auto update 22.2" || echo "Sin cambios"
           git push
