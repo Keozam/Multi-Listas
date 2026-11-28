@@ -2,14 +2,42 @@ import asyncio
 import re
 from playwright.async_api import async_playwright
 
+def elegir_mejor(lista):
+    # 1. Quita los malos: Dailymotion, con token, con Expires, con Cookie
+    limpios = []
+    for u in lista:
+        bajo = u.lower()
+        if "dailymotion" in bajo:
+            continue
+        if "token=" in bajo or "expires=" in bajo or "cookie" in bajo:
+            continue
+        if "manifest.m3u8?" in bajo:
+            continue
+        limpios.append(u)
+
+    if not limpios:
+        # Si todos eran malos, regresa el primero para no dejarlo vacio
+        # Pero 【entity-El Financiero¦canonical_name=El Financiero】 va a seguir fallando por el token
+        return lista[0] if lista else None
+
+    # 2. Prefiere los que terminan limpio en .m3u8 sin ?
+    for u in limpios:
+        if u.endswith(".m3u8"):
+            return u
+
+    # 3. Prefiere master / playlist / index
+    for u in limpios:
+        bajo = u.lower()
+        if "master.m3u8" in bajo or "playlist.m3u8" in bajo or "index.m3u8" in bajo:
+            return u
+
+    return limpios[0]
+
 async def main():
     with open("paginas.txt", encoding="utf-8") as f:
         lineas = [l.strip() for l in f if l.strip()]
 
-    # Salta las primeras 2 lineas que dicen DO NOT EDIT
     lineas = lineas[2:]
-
-    # Ahora lee de 2 en 2: Info | URL
     canales = []
     for i in range(0, len(lineas), 2):
         if i + 1 < len(lineas):
@@ -45,7 +73,9 @@ async def main():
                 print(f"ERROR en {url}: {e}")
 
             if encontrados:
-                resultados.append((nombre, grupo, logo, cuid, encontrados[0]))
+                mejor = elegir_mejor(encontrados)
+                print(f"MEJOR ELEGIDO: {mejor}")
+                resultados.append((nombre, grupo, logo, cuid, mejor))
             else:
                 print(f"NO SE ENCONTRO M3U8 en {url}")
 
