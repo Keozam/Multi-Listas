@@ -2,13 +2,11 @@
 #EXTINF:-1 tvg-id="nuestro.cine.22.2" tvg-name="Nuestro Cine 22.2" tvg-logo="https://logo.clearbit.com/canal22.org.mx" group-title="MULTILISTAS" CUID="nuestro.cine.22.2",Nuestro Cine 22.2
 https://5fc584f3f19c9.streamlock.net/canal222/videocanal222/playlist.m3u8
 #EXTINF:-1 tvg-id="latina.tv" tvg-name="Latina TV" tvg-logo="https://logo.clearbit.com/canal26.com" group-title="MULTILISTAS" CUID="latina.tv",Latina TV
-https://g5.mc-slo.transport.edge-access.net/a06/ngrp:latinatv-100188_all/latinatv-100188_480p.m3u8
-#EXTINF:-1 tvg-id="musictop" tvg-name="MusicTop" tvg-logo="https://logo.clearbit.com/canal26.com" group-title="MULTILISTAS" CUID="musictop",MusicTop
-https://g1.proy-slo.transport.edge-access.net/a01/ngrp:musictop-100188_all/musictop-100188_480p.m3u8
+https://g3.proy-hor.transport.edge-access.net/a06/ngrp:latinatv-100188_all/latinatv-100188_480p.m3u8
 #EXTINF:-1 tvg-id="cm.cronica" tvg-name="CM" tvg-logo="https://logo.clearbit.com/cronica.com.ar" group-title="MULTILISTAS" CUID="cm.cronica",CM
-https://g4.vxral-slo.transport.edge-access.net/b08/ngrp:CM_CanaldelaMusica-100044_all/CM_CanaldelaMusica-100044_720p.m3u8
+https://g3.proy-hor.transport.edge-access.net/b08/ngrp:CM_CanaldelaMusica-100044_all/CM_CanaldelaMusica-100044_720p.m3u8
 #EXTINF:-1 tvg-id="elfinanciero.tv" tvg-name="El Financiero TV" tvg-logo="https://logo.clearbit.com/elfinanciero.com.mx" group-title="MULTILISTAS" CUID="elfinanciero.tv",El Financiero TV
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(IbkbkUMTmQtFZBx8pS-xY1nT54VmeoIV_LDxhH--MCWydrKMObqBSUtD5kzVWIH9d-biQSsDgDSL6e3DrmDEMzWckVwOQu-4NFS-dF6VQAz9ktZ_Yiw2vttFxt3Br41fTPwUFdiZR-pJwjKCGDCTBAYFnhCPoK1bJeKCLA5Ke5-8A1e_hNG6es03V43fPZjK)/cloud/3/x90qe0k/d/live-h264-240.m3u8
+https://live2.eu-north-1a.cf.dmcdn.net/sec2(LGXu59Wg1D5LvAeisWokhhZzJyf6790ljLsXp6avZF9jkRGXqAkwtzFZ_KjhTpO5uWkIInTdNz5LgANgE41rXScNHzqBnfp3blbq_zcP2SqYtZFMeBL38697RKLl0v24oGdrNSKLPCvLTLO88H6knawoC3ZQMY-VSjrcxZwBQ0-S9n8YECKxEpO82GbBq6cJ)/cloud/3/x90qe0k/d/live-h264-240.m3u8
 #EXTINF:-1 tvg-id="ent.channel" tvg-name="Ent Channel" tvg-logo="https://logo.clearbit.com/40mediagroup.com" group-title="MULTILISTAS" CUID="ent.channel",Ent Channel
 https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="ent.movies" tvg-name="Ent Movies" tvg-logo="https://logo.clearbit.com/40mediagroup.com" group-title="MULTILISTAS" CUID="ent.movies",Ent Movies
