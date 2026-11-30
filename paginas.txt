@@ -4,15 +4,6 @@
 Nuestro Cine 22.2 | MULTILISTAS | https://logo.clearbit.com/canal22.org.mx | nuestro.cine.22.2
 https://www.canal22.org.mx/mx_nuestro_cine.html
 
-Latina TV | MULTILISTAS | https://logo.clearbit.com/canal26.com | latina.tv
-https://www.canal26.com/latinatv/
-
-MusicTop | MULTILISTAS | https://logo.clearbit.com/canal26.com | musictop
-https://www.canal26.com/musictop/
-
-CM | MULTILISTAS | https://logo.clearbit.com/cronica.com.ar | cm.cronica
-https://www.cronica.com.ar/elcanaldemusica/cm-en-vivo/
-
 El Financiero TV | MULTILISTAS | https://logo.clearbit.com/elfinanciero.com.mx | elfinanciero.tv
 https://www.elfinanciero.com.mx/tv/
 
@@ -24,3 +15,6 @@ https://www.40mediagroup.com/canales/ent-movies/
 
 Ent Family | MULTILISTAS | https://logo.clearbit.com/40mediagroup.com | ent.family
 https://www.40mediagroup.com/canales/ent-family/
+
+Ent Comedy | MULTILISTAS | https://logo.clearbit.com/40mediagroup.com | ent.comedy
+https://www.40mediagroup.com/canales/ent-comedy/
