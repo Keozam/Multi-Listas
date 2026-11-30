@@ -31,34 +31,29 @@ while i < len(lineas):
 
 print(f"TOTAL CANALES: {len(canales)}", flush=True)
 
-def elegir_m3u8(urls):
+def elegir_m3u8(urls, nombre=""):
     urls = [u for u in urls if ".m3u8" in u and "dailymotion" not in u.lower() and "token" not in u.lower()]
     if not urls:
         return None
-    # 1. Busca el MASTER que trae VIDEO + AUDIO juntos
-    for u in urls:
-        try:
-            r = requests.get(u, timeout=10, headers={"User-Agent": "Mozilla/5.0"})
-            txt = r.text
-            # Tiene que tener RESOLUTION = video, y TYPE=AUDIO = audio
-            # Si solo tiene TYPE=AUDIO sin RESOLUTION, es puro audio, NO lo agarres
-            if "RESOLUTION=" in txt and "TYPE=AUDIO" in txt:
-                print(f"  Elegido VIDEO+AUDIO: {u}", flush=True)
+    # Para El Financiero: agarra el MASTER directo, sin descargarlo
+    # El MASTER es el que dice master, playlist, index o live
+    # Los que dicen 720, 480, 360, audio, son variantes, esos NO
+    if "financiero" in nombre.lower():
+        print(f"  Todos los m3u8 de Financiero:", flush=True)
+        for u in urls:
+            print(f"    - {u}", flush=True)
+        for u in urls:
+            low = u.lower()
+            if "master" in low or "playlist.m3u8" in low or "index.m3u8" in low or "/live" in low:
+                print(f"  Elegido MASTER Financiero: {u}", flush=True)
                 return u
-        except Exception as e:
-            print(f"  No se pudo checar {u}: {e}", flush=True)
-            pass
-    # 2. Si no hay MASTER con audio, busca uno que si tenga RESOLUTION
-    for u in urls:
-        try:
-            r = requests.get(u, timeout=10, headers={"User-Agent": "Mozilla/5.0"})
-            txt = r.text
-            if "RESOLUTION=" in txt and "#EXT-X-STREAM-INF" in txt:
-                print(f"  Elegido con VIDEO: {u}", flush=True)
+        # Si no hay MASTER con nombre, agarra el que NO tenga numero de calidad en la URL
+        for u in urls:
+            low = u.lower()
+            if "720" not in low and "480" not in low and "360" not in low and "1080" not in low and "audio" not in low and "aac" not in low:
+                print(f"  Elegido MASTER sin numero: {u}", flush=True)
                 return u
-        except Exception:
-            pass
-    # 3. Si nada, usa el de 720p como antes
+    # Para los demas, 720p normal
     def score(u):
         m = re.search(r'(\d{3,4})p', u)
         if m:
@@ -103,7 +98,7 @@ for nombre, grupo, logo, cuid, page_url in canales:
     print(f"\nProcesando {nombre}...", flush=True)
     m3u8s = sacar_m3u8(page_url)
     print(f"  Encontrados: {len(m3u8s)}", flush=True)
-    elegido = elegir_m3u8(m3u8s)
+    elegido = elegir_m3u8(m3u8s, nombre)
     if elegido:
         print(f"  ENCONTRADO {nombre} -> {elegido}", flush=True)
         salida.append(f'#EXTINF:-1 tvg-id="{cuid}" tvg-name="{nombre}" tvg-logo="{logo}" group-title="{grupo}" CUID="{cuid}",{nombre}')
