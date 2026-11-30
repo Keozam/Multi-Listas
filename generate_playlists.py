@@ -82,6 +82,10 @@ for nombre, grupo, logo, cuid, page_url in canales:
     elegido = elegir_m3u8(m3u8s)
     if elegido:
         print(f"  ENCONTRADO {nombre} -> {elegido}", flush=True)
+        if "canal26" in page_url.lower():
+            salida.append('#EXTVLCOPT:http-referrer=https://www.canal26.com/')
+            salida.append('#EXTVLCOPT:http-origin=https://www.canal26.com')
+            salida.append('#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36')
         salida.append(f'#EXTINF:-1 tvg-id="{cuid}" tvg-name="{nombre}" tvg-logo="{logo}" group-title="{grupo}" CUID="{cuid}",{nombre}')
         salida.append(elegido)
         ok += 1
