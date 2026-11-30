@@ -35,16 +35,30 @@ def elegir_m3u8(urls):
     urls = [u for u in urls if ".m3u8" in u and "dailymotion" not in u.lower() and "token" not in u.lower()]
     if not urls:
         return None
+    # 1. Busca el MASTER que trae VIDEO + AUDIO juntos
     for u in urls:
         try:
             r = requests.get(u, timeout=10, headers={"User-Agent": "Mozilla/5.0"})
             txt = r.text
-            if "TYPE=AUDIO" in txt or "#EXT-X-STREAM-INF" in txt:
-                print(f"  Elegido con AUDIO: {u}", flush=True)
+            # Tiene que tener RESOLUTION = video, y TYPE=AUDIO = audio
+            # Si solo tiene TYPE=AUDIO sin RESOLUTION, es puro audio, NO lo agarres
+            if "RESOLUTION=" in txt and "TYPE=AUDIO" in txt:
+                print(f"  Elegido VIDEO+AUDIO: {u}", flush=True)
                 return u
         except Exception as e:
-            print(f"  No se pudo checar audio de {u}: {e}", flush=True)
+            print(f"  No se pudo checar {u}: {e}", flush=True)
             pass
+    # 2. Si no hay MASTER con audio, busca uno que si tenga RESOLUTION
+    for u in urls:
+        try:
+            r = requests.get(u, timeout=10, headers={"User-Agent": "Mozilla/5.0"})
+            txt = r.text
+            if "RESOLUTION=" in txt and "#EXT-X-STREAM-INF" in txt:
+                print(f"  Elegido con VIDEO: {u}", flush=True)
+                return u
+        except Exception:
+            pass
+    # 3. Si nada, usa el de 720p como antes
     def score(u):
         m = re.search(r'(\d{3,4})p', u)
         if m:
