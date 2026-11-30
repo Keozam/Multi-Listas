@@ -42,4 +42,63 @@ def elegir_m3u8(urls):
             if "TYPE=AUDIO" in txt or "#EXT-X-STREAM-INF" in txt:
                 print(f"  Elegido con AUDIO: {u}", flush=True)
                 return u
-        except Exception as
+        except Exception as e:
+            print(f"  No se pudo checar audio de {u}: {e}", flush=True)
+            pass
+    def score(u):
+        m = re.search(r'(\d{3,4})p', u)
+        if m:
+            h = int(m.group(1))
+            if h <= 720:
+                return (0, -h)
+            else:
+                return (1, h)
+        return (2, 0)
+    urls.sort(key=score)
+    return urls[0]
+
+def sacar_m3u8(page_url):
+    encontrados = []
+    try:
+        with sync_playwright() as p:
+            b = p.chromium.launch(headless=True)
+            pg = b.new_page()
+            def on_resp(resp):
+                if ".m3u8" in resp.url:
+                    encontrados.append(resp.url)
+            pg.on("response", on_resp)
+            pg.goto(page_url, timeout=30000)
+            if "tubitv" in page_url.lower():
+                for texto in ["Reproducir", "Play"]:
+                    try:
+                        pg.get_by_role("button", name=texto).click(timeout=3000)
+                        break
+                    except Exception:
+                        pass
+                pg.wait_for_timeout(15000)
+            else:
+                pg.wait_for_timeout(8000)
+            b.close()
+    except Exception as e:
+        print(f"  Playwright fallo: {e}", flush=True)
+    return encontrados
+
+salida = ["#EXTM3U"]
+ok = 0
+for nombre, grupo, logo, cuid, page_url in canales:
+    print(f"\nProcesando {nombre}...", flush=True)
+    m3u8s = sacar_m3u8(page_url)
+    print(f"  Encontrados: {len(m3u8s)}", flush=True)
+    elegido = elegir_m3u8(m3u8s)
+    if elegido:
+        print(f"  ENCONTRADO {nombre} -> {elegido}", flush=True)
+        salida.append(f'#EXTINF:-1 tvg-id="{cuid}" tvg-name="{nombre}" tvg-logo="{logo}" group-title="{grupo}" CUID="{cuid}",{nombre}')
+        salida.append(elegido)
+        ok += 1
+    else:
+        print(f"  NO SE ENCONTRO M3U8 para {nombre}", flush=True)
+
+with open("lista.m3u", "w", encoding="utf-8") as f:
+    f.write("\n".join(salida) + "\n")
+
+print(f"\n=== GUARDADO lista.m3u con {ok} de {len(canales)} ===", flush=True)
