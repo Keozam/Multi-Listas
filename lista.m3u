@@ -2,14 +2,10 @@
 #EXTINF:-1 tvg-id="nuestro.cine.22.2" tvg-name="Nuestro Cine 22.2" tvg-logo="https://logo.clearbit.com/canal22.org.mx" group-title="MULTILISTAS" CUID="nuestro.cine.22.2",Nuestro Cine 22.2
 https://5fc584f3f19c9.streamlock.net/canal222/videocanal222/playlist.m3u8
 #EXTINF:-1 tvg-id="elfinanciero.tv" tvg-name="El Financiero TV" tvg-logo="https://logo.clearbit.com/elfinanciero.com.mx" group-title="MULTILISTAS" CUID="elfinanciero.tv",El Financiero TV
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(fTRbSBJ_XwtgmyQUyc4fo4lS0Y0Z7yfHnej8HRW1_IgNYUnjP_688DxzYFgQkbkz8si2Jwjgxqv_0BXe2fBqdI7xySeYiwtUblFyC8Eq9xuObALiwUIEsNUtQ-1p84IcnR54IHkCdqvEbT79gMxqf_lZpIZvp6Z2NxE0RiZ6tBH6zC90VC7XbEKC2zguA_75WPWwQCyBjDm0ENP_0mx2TQ)/cloud/004/3/x90qe0k/d/live-aac-64.m3u8
+https://live2.eu-north-1a.cf.dmcdn.net/sec2(kPB-7m0NrqUmEZoXXJ36S5GFOjoq3c4mKCW1sjQqu0G-7GuKVX500ryLh3n-ZVW8s9jys0O4bh49xmGQZZDtifyIqHWfjBR__Mn16tL4DPEV1NEQnsW1aMTFJh0eA2m8KHn8o8tlC8JHGApgBfJj4YX1X3ZcrX8E4AOyyhiF3hx12RQOw3cnHkdEmkfSMrd5kyCWmAgQEz32Ic9J-9j_ZQ)/cloud/004/3/x90qe0k/d/live-aac-64.m3u8
 #EXTINF:-1 tvg-id="ent.channel" tvg-name="Ent Channel" tvg-logo="https://www.40mediagroup.com/channels/ent-channel.webp" group-title="MULTILISTAS" CUID="ent.channel",Ent Channel
 https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-id="ent.movies" tvg-name="Ent Movies" tvg-logo="https://www.40mediagroup.com/channels/ent-movies.webp" group-title="MULTILISTAS" CUID="ent.movies",Ent Movies
-https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="ent.family" tvg-name="Ent Family" tvg-logo="https://static.elektamedia.com/ch/entf.png" group-title="MULTILISTAS" CUID="ent.family",Ent Family
 https://cdn.40mediagroup.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="ent.comedy" tvg-name="Ent Comedy" tvg-logo="https://logo.clearbit.com/40mediagroup.com" group-title="MULTILISTAS" CUID="ent.comedy",Ent Comedy
 https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-id="ent.totalmusica" tvg-name="Totalmusic" tvg-logo="https://logo.clearbit.com/40mediagroup.com" group-title="MULTILISTAS" CUID="ent.totalmusica",Totalmusic
-https://cdn.40mediagroup.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
