@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="elfinanciero.tv" tvg-name="El Financiero TV" tvg-logo="https://logo.clearbit.com/elfinanciero.com.mx" group-title="MULTILISTAS" CUID="elfinanciero.tv",El Financiero TV
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(KHZyhcmFuQFoGprWrOmru7wUlrzxFcKGkGCz3zlZWYChJF3YzziqVZri_S_Feci-2VigH2J6g1vGsX8e5vab2yqQZRu2rj8vKR0R0lMcfSVkkqfhHcC7Xf9mSxQu-RPppFDaUa2aMz4817WZMNi_MFtyHLMi8PndFkjMReGGJaTu5X_M6u3XEjEVP6YN5fE1-CQfmFPXu2zOWa3vtoOclA)/cloud/004/3/x90qe0k/d/live-h264-240.m3u8
+https://live2.eu-north-1a.cf.dmcdn.net/sec2(hLOFeWq-5bYtlLUseZnhdkPGlegH4mAaqtpIVxB35GgyV8xEzUlZbU9VlfrYd88IAReSaU9_mKRRk4WcTz44x8yCk0k2It-xReKaPSQkF8I48V65mCavNf2uygxLw8olO-rm1HPMbbxpdVp89_GOMrdnXdjvBSIfDRH8M9DqppSN5B6T4dL45clC8il0z8D5tz4UybcUbRrbuEdcFOvaYw)/cloud/004/3/x90qe0k/d/live-h264-240.m3u8
 #EXTINF:-1 tvg-id="ent.channel" tvg-name="Ent Channel" tvg-logo="https://www.40mediagroup.com/channels/ent-channel.webp" group-title="MULTILISTAS" CUID="ent.channel",Ent Channel
 https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="ent.movies" tvg-name="Ent Movies" tvg-logo="https://www.40mediagroup.com/channels/ent-movies.webp" group-title="MULTILISTAS" CUID="ent.movies",Ent Movies
